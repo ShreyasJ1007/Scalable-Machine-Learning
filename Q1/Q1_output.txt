@@ -1,0 +1,159 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/05/07 16:20:49 INFO SparkContext: Running Spark version 4.1.0
+26/05/07 16:20:49 INFO SparkContext: OS info Linux, 3.10.0-1160.145.1.el7.x86_64, amd64
+26/05/07 16:20:49 INFO SparkContext: Java version 17.0.4+8
+26/05/07 16:20:49 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/05/07 16:20:49 WARN SparkConf: Note that spark.local.dir will be overridden by the value set by the cluster manager (via SPARK_LOCAL_DIRS in standalone/kubernetes and LOCAL_DIRS in YARN).
+26/05/07 16:20:49 INFO ResourceUtils: ==============================================================
+26/05/07 16:20:49 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/05/07 16:20:49 INFO ResourceUtils: ==============================================================
+26/05/07 16:20:49 INFO SparkContext: Submitted application: Q1  Log Mining and Analysis
+26/05/07 16:20:50 INFO SecurityManager: Changing view acls to: acr25sj
+26/05/07 16:20:50 INFO SecurityManager: Changing modify acls to: acr25sj
+26/05/07 16:20:50 INFO SecurityManager: Changing view acls groups to: acr25sj
+26/05/07 16:20:50 INFO SecurityManager: Changing modify acls groups to: acr25sj
+26/05/07 16:20:50 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: acr25sj groups with view permissions: EMPTY; users with modify permissions: acr25sj; groups with modify permissions: EMPTY; RPC SSL disabled
+26/05/07 16:20:50 INFO Utils: Successfully started service 'sparkDriver' on port 35904.
+26/05/07 16:20:50 INFO SparkEnv: Registering MapOutputTracker
+26/05/07 16:20:50 INFO SparkEnv: Registering BlockManagerMaster
+26/05/07 16:20:50 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/05/07 16:20:50 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/05/07 16:20:50 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/05/07 16:20:50 INFO DiskBlockManager: Created local directory at /mnt/parscratch/users/acr25sj/blockmgr-0fcf6c63-23f6-4b6c-8693-50269af50414
+26/05/07 16:20:50 INFO SparkEnv: Registering OutputCommitCoordinator
+26/05/07 16:20:51 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/05/07 16:20:51 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/05/07 16:20:51 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/05/07 16:20:51 INFO ResourceProfile: Limiting resource is cpu
+26/05/07 16:20:51 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/05/07 16:20:51 INFO SecurityManager: Changing view acls to: acr25sj
+26/05/07 16:20:51 INFO SecurityManager: Changing modify acls to: acr25sj
+26/05/07 16:20:51 INFO SecurityManager: Changing view acls groups to: acr25sj
+26/05/07 16:20:51 INFO SecurityManager: Changing modify acls groups to: acr25sj
+26/05/07 16:20:51 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: acr25sj groups with view permissions: EMPTY; users with modify permissions: acr25sj; groups with modify permissions: EMPTY; RPC SSL disabled
+26/05/07 16:20:51 INFO Executor: Starting executor ID driver on host node029.pri.stanage.alces.network
+26/05/07 16:20:51 INFO Executor: OS info Linux, 3.10.0-1160.145.1.el7.x86_64, amd64
+26/05/07 16:20:51 INFO Executor: Java version 17.0.4+8
+26/05/07 16:20:51 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/05/07 16:20:51 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@687c27a7 for default.
+26/05/07 16:20:51 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 41888.
+26/05/07 16:20:51 INFO NettyBlockTransferService: Server created on node029.pri.stanage.alces.network:41888
+26/05/07 16:20:51 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/05/07 16:20:51 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, node029.pri.stanage.alces.network, 41888, None)
+26/05/07 16:20:51 INFO BlockManagerMasterEndpoint: Registering block manager node029.pri.stanage.alces.network:41888 with 4.6 GiB RAM, BlockManagerId(driver, node029.pri.stanage.alces.network, 41888, None)
+26/05/07 16:20:51 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, node029.pri.stanage.alces.network, 41888, None)
+26/05/07 16:20:51 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, node029.pri.stanage.alces.network, 41888, None)
+Reading log file from: ./Data/NASA_access_log_Jul95
+Total log lines: 1891715
++-----------------------------------------------------------------------------------------------------------------------+
+|value                                                                                                                  |
++-----------------------------------------------------------------------------------------------------------------------+
+|199.72.81.55 - - [01/Jul/1995:00:00:01 -0400] "GET /history/apollo/ HTTP/1.0" 200 6245                                 |
+|unicomp6.unicomp.net - - [01/Jul/1995:00:00:06 -0400] "GET /shuttle/countdown/ HTTP/1.0" 200 3985                      |
+|199.120.110.21 - - [01/Jul/1995:00:00:09 -0400] "GET /shuttle/missions/sts-73/mission-sts-73.html HTTP/1.0" 200 4085   |
+|burger.letters.com - - [01/Jul/1995:00:00:11 -0400] "GET /shuttle/countdown/liftoff.html HTTP/1.0" 304 0               |
+|199.120.110.21 - - [01/Jul/1995:00:00:11 -0400] "GET /shuttle/missions/sts-73/sts-73-patch-small.gif HTTP/1.0" 200 4179|
++-----------------------------------------------------------------------------------------------------------------------+
+only showing top 5 rows
+Parsed rows (non-empty host): 1891714
++--------------------+---+----+
+|host                |day|hour|
++--------------------+---+----+
+|199.72.81.55        |1  |0   |
+|unicomp6.unicomp.net|1  |0   |
+|199.120.110.21      |1  |0   |
+|burger.letters.com  |1  |0   |
+|199.120.110.21      |1  |0   |
++--------------------+---+----+
+only showing top 5 rows
+
+ -- TASK A: Sector totals -- 
+  UK academic (.ac.uk)  total_requests=25009  unique_hosts=1022
+  UK company (.co.uk)  total_requests=22225  unique_hosts=1116
+  UK government (.gov.uk)  total_requests=195  unique_hosts=15
+ Sector  Total Requests  Unique Hosts
+ .ac.uk           25009          1022
+ .co.uk           22225          1116
+.gov.uk             195            15
+
+ -- TASK B: UK academic institutions vs Sheffield -- 
+Distinct UK academic institutions: 141
++------------+-----+
+|institution |count|
++------------+-----+
+|hensa.ac.uk |4257 |
+|rl.ac.uk    |1158 |
+|ucl.ac.uk   |1036 |
+|man.ac.uk   |921  |
+|ic.ac.uk    |851  |
+|soton.ac.uk |808  |
+|bham.ac.uk  |629  |
+|shef.ac.uk  |623  |
+|le.ac.uk    |616  |
+|ed.ac.uk    |579  |
+|gla.ac.uk   |560  |
+|surrey.ac.uk|527  |
+|cam.ac.uk   |513  |
+|ox.ac.uk    |463  |
+|brad.ac.uk  |443  |
++------------+-----+
+only showing top 15 rows
+Sheffield (shef.ac.uk): 623 requests
+Institutions with more requests than Sheffield: 7
+institution  requests
+hensa.ac.uk      4257
+   rl.ac.uk      1158
+  ucl.ac.uk      1036
+  man.ac.uk       921
+   ic.ac.uk       851
+soton.ac.uk       808
+ bham.ac.uk       629
+
+ -- TASK C: Top 9 UK companies + Others -- 
+Distinct UK company institutions: 200
++---------------+-----+
+|company        |count|
++---------------+-----+
+|demon.co.uk    |11719|
+|bt.co.uk       |1241 |
+|easynet.co.uk  |833  |
+|nsm.co.uk      |365  |
+|mistral.co.uk  |351  |
+|icl.co.uk      |319  |
+|pncl.co.uk     |310  |
+|rmplc.co.uk    |306  |
+|bbc.co.uk      |291  |
+|zynet.co.uk    |289  |
+|dircon.co.uk   |283  |
+|pavilion.co.uk |254  |
+|aladdin.co.uk  |237  |
+|tcp.co.uk      |166  |
+|anglianet.co.uk|152  |
++---------------+-----+
+only showing top 15 rows
+
+Top 9 UK companies + Others:
+      company  count
+  demon.co.uk  11719
+     bt.co.uk   1241
+easynet.co.uk    833
+    nsm.co.uk    365
+mistral.co.uk    351
+    icl.co.uk    319
+   pncl.co.uk    310
+  rmplc.co.uk    306
+    bbc.co.uk    291
+       Others   6490
+Saved: ./Output/Q1_C_top_uk_companies.png
+
+ -- TASK D: Heatmaps ---
+
+D1 --  hensa.ac.uk (4257 requests)
+Saved: ./Output/Q1_D1_heatmap_ac_hensa_ac_uk.png
+D2 -- demon.co.uk (11719 requests)
+Saved: ./Output/Q1_D2_heatmap_co_demon_co_uk.png
+D3 -- All (.gov.uk): 195 requests
+Saved: ./Output/Q1_D3_heatmap_gov_uk.png
+
+Q1 -- done
